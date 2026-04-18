@@ -1,0 +1,5 @@
+APP_TITLE = "Очистка временных рядов"
+APP_SUBTITLE = ""
+
+RESULTS_DIALOG_WIDTH = 1320
+RESULTS_DIALOG_HEIGHT = 820
